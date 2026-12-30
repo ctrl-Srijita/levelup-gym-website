@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Level Up — IRON &amp; IGRIS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand"><span class="dot"></span> LEVEL UP</div>
+    <nav class="links">
+      <a href="#locations" data-nav>Locations</a>
+      <a href="#trainers" data-nav>Trainers</a>
+      <a href="#diet" data-nav>Diet Plans</a>
+      <a href="#tracker" data-nav>Tracker</a>
+      <a href="#membership" data-nav>Membership</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <div class="nav-right">
+      <span class="user-chip" id="userChip" hidden></span>
+      <button class="nav-login" id="authBtn" type="button">Login</button>
+      <a href="#membership" class="nav-cta">Join Now</a>
+    </div>
+    <button class="burger" id="burgerBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#locations">Locations</a>
+  <a href="#trainers">Trainers</a>
+  <a href="#diet">Diet Plans</a>
+  <a href="#tracker">Tracker</a>
+  <a href="#membership">Membership</a>
+  <a href="#contact">Contact</a>
+  <a href="#" id="authBtnMobile">Login</a>
+</div>
+
+<section class="hero">
+  <div class="hero-media" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="hwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17131f"/><stop offset="1" stop-color="#0c0b10"/></linearGradient>
+        <linearGradient id="hfloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1624"/><stop offset="1" stop-color="#09080c"/></linearGradient>
+        <radialGradient id="hlight" cx="50%" cy="0%" r="70%"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".55"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#hwall)"/>
+      <rect y="640" width="1600" height="260" fill="url(#hfloor)"/>
+      <ellipse cx="420" cy="0" rx="260" ry="320" fill="url(#hlight)"/>
+      <ellipse cx="1000" cy="0" rx="300" ry="360" fill="url(#hlight)"/>
+      <ellipse cx="1460" cy="0" rx="220" ry="300" fill="url(#hlight)"/>
+      <g fill="#1f1a2b"><rect x="120" y="140" width="14" height="520"/><rect x="560" y="140" width="14" height="520"/><rect x="1000" y="140" width="14" height="520"/><rect x="1440" y="140" width="14" height="520"/></g>
+      <g fill="#241e33">
+        <rect x="1060" y="470" width="480" height="10"/><rect x="1060" y="560" width="480" height="10"/>
+        <g id="db"><rect x="1080" y="440" width="46" height="30" rx="4"/><rect x="1126" y="452" width="26" height="6"/><rect x="1152" y="440" width="46" height="30" rx="4"/></g>
+        <use href="#db" x="150"/><use href="#db" x="300"/><use href="#db" x="-0" y="90"/><use href="#db" x="150" y="90"/><use href="#db" x="300" y="90"/>
+      </g>
+      <g fill="#2a2338"><rect x="300" y="330" width="14" height="330"/><rect x="760" y="330" width="14" height="330"/><rect x="290" y="322" width="494" height="14" rx="3"/></g>
+      <g fill="#352b4a"><rect x="180" y="352" width="1000" height="9" rx="4"/>
+        <rect x="205" y="300" width="22" height="113" rx="4"/><rect x="232" y="318" width="18" height="77" rx="4"/>
+        <rect x="1135" y="300" width="22" height="113" rx="4"/><rect x="1110" y="318" width="18" height="77" rx="4"/></g>
+      <rect x="0" y="700" width="1600" height="3" fill="#8B5CF6" opacity=".18"/>
+    </svg>
+    <div class="hero-photo"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-stripe"><div class="bar"></div></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">TWO GYMS. ONE STANDARD.</p>
+    <h1>TRAIN LIKE<br>IT <span class="accent">MATTERS.</span></h1>
+    <p class="sub">IRON and IGRIS — two Level Up training floors, built on the same standard of coaching, equipment and results. Pick the one closer to you.</p>
+    <div class="hero-ctas">
+      <a href="#locations" class="btn btn-primary">Find Your Gym</a>
+      <a href="#trainers" class="btn btn-ghost">Meet the Trainers</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><b>4.8★</b><span>IRON · 192 REVIEWS</span></div>
+      <div class="hstat"><b>4.5★</b><span>IGRIS · 34 REVIEWS</span></div>
+      <div class="hstat"><b>2</b><span>LOCATIONS, ONE MEMBERSHIP</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="locations">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">OUR FLOORS</p>
+      <h2>Two gyms, same house</h2>
+      <p>Both run under Level Up. Pick whichever is closer — the coaching standard doesn't change.</p>
+    </div>
+    <div class="locations-grid">
+      <div class="loc-card">
+        <div class="loc-photo">Gym photo — added soon</div>
+        <div class="loc-top">
+          <div>
+            <h3>IRON</h3>
+          </div>
+          <div class="rating"><b>4.8★</b> (192)</div>
+        </div>
+        <div class="loc-meta">
+          <div>Address: <span>xxxxx xxxxx, xxxxx xxxxx</span></div>
+          <div>Hours: <span>xx:xx AM – xx:xx PM</span></div>
+          <div>Phone: <span>xxxxx xxxxx</span></div>
+        </div>
+        <div class="loc-quote">"Helpful and cooperative trainers, equipped with modern instruments and good ambiance."</div>
+        <div class="loc-actions">
+          <a class="btn btn-primary btn-small" href="#contact">Get Directions</a>
+          <a class="btn btn-ghost btn-small" href="#contact">Call Gym</a>
+        </div>
+      </div>
+      <div class="loc-card">
+        <div class="loc-photo">Gym photo — added soon</div>
+        <div class="loc-top">
+          <div>
+            <h3>IGRIS</h3>
+          </div>
+          <div class="rating"><b>4.5★</b> (34)</div>
+        </div>
+        <div class="loc-meta">
+          <div>Address: <span>xxxxx xxxxx, xxxxx xxxxx</span></div>
+          <div>Hours: <span>xx:xx AM – xx:xx PM</span></div>
+          <div>Phone: <span>xxxxx xxxxx</span></div>
+        </div>
+        <div class="loc-quote">"Good equipment, great people and helpful trainer."</div>
+        <div class="loc-actions">
+          <a class="btn btn-primary btn-small" href="#contact">Get Directions</a>
+          <a class="btn btn-ghost btn-small" href="#contact">Call Gym</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">FLOOR TIMINGS</p>
+      <h2>When to show up</h2>
+      <p>Same timing structure at both locations. Ladies' hours are a dedicated floor slot, not a shared session.</p>
+    </div>
+    <div class="schedule-wrap">
+      <div class="slot morning">
+        <span class="tag">MORNING · UNISEX</span>
+        <div class="time">6:30 – 11:30 AM</div>
+        <p>Early floor session for both gyms. Best for free weights and machine access before it fills up.</p>
+      </div>
+      <div class="slot ladies">
+        <span class="tag">AFTERNOON · LADIES ONLY</span>
+        <div class="time">4:00 – 6:00 PM</div>
+        <p>Reserved floor time, trainers on hand, no mixed-gender access during this window.</p>
+      </div>
+      <div class="slot evening">
+        <span class="tag">EVENING · UNISEX</span>
+        <div class="time">6:00 – 10:00 PM</div>
+        <p>Peak floor hours. Group energy, full equipment access, most trainers on shift.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="trainers">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">THE COACHES</p>
+      <h2>Trainers on the floor</h2>
+      <p>Hover a card for their focus area. On phone, tap the card instead.</p>
+    </div>
+    <div class="trainer-grid" id="trainerGrid"></div>
+  </div>
+</section>
+
+<section id="diet">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">NUTRITION</p>
+      <h2>Preset diet plans</h2>
+      <p>Starting templates our trainers hand out on day one. Tap a card to open the daily breakdown.</p>
+    </div>
+    <div class="diet-grid" id="dietGrid"></div>
+  </div>
+</section>
+
+<section id="tracker">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">STAY ACCOUNTABLE</p>
+      <h2>Progress tracker</h2>
+      <p>Log your weight after each weigh-in and watch the trend. Log in and your weigh-ins are saved to your account, ready on any device.</p>
+    </div>
+    <div class="tracker-box">
+      <div class="tracker-lock" id="trackerLock">
+        <div class="lock-inner">
+          <h4>Log in to track your progress</h4>
+          <p>Create a free member account and your history is saved every time you come back.</p>
+          <button class="btn btn-primary" id="lockLoginBtn" type="button">Login / Sign up</button>
+          <p class="lock-warn" id="fileWarn" hidden>This page was opened as a file. Start the server (<code>npm start</code>) and open <code>http://localhost:3000</code> so login can work.</p>
+        </div>
+      </div>
+      <div class="tracker-form">
+        <div class="field">
+          <label for="logDate">Date</label>
+          <input type="date" id="logDate">
+        </div>
+        <div class="tracker-row2">
+          <div class="field">
+            <label for="logWeight">Weight (kg)</label>
+            <input type="number" id="logWeight" step="0.1" placeholder="e.g. 78.4">
+          </div>
+          <div class="field">
+            <label for="logNote">Session</label>
+            <select id="logNote">
+              <option value="Push">Push day</option>
+              <option value="Pull">Pull day</option>
+              <option value="Legs">Leg day</option>
+              <option value="Cardio">Cardio</option>
+              <option value="Rest">Rest day</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn btn-primary" id="logSaveBtn" style="width:100%; justify-content:center;">Log Entry</button>
+        <div class="tracker-status" id="trackerStatus"></div>
+      </div>
+      <div class="tracker-chart">
+        <div class="chart-head">
+          <h4>Weight trend</h4>
+          <div class="chart-stats">
+            <div><b id="statLatest">—</b>Latest (kg)</div>
+            <div><b id="statChange">—</b>Since first log</div>
+            <div><b id="statCount">0</b>Entries</div>
+          </div>
+        </div>
+        <div class="chart-holder">
+          <svg id="chartSvg" viewBox="0 0 600 220" width="100%" height="220" preserveAspectRatio="none"></svg>
+        </div>
+        <div class="log-list" id="logList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="membership">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">JOIN THE FLOOR</p>
+      <h2>Membership plans</h2>
+      <p>Same pricing tiers at both locations. Lifetime is a one-time buy-in, no renewal.</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <h4>3-Month</h4>
+        <div class="plan-price">Short<span> term</span></div>
+        <div class="plan-sub">Best for trying the floor out</div>
+        <ul class="plan-feats">
+          <li>Full gym floor access</li>
+          <li>Locker use</li>
+          <li>Diet plan handout</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Enquire</a>
+      </div>
+      <div class="plan-card">
+        <h4>6-Month</h4>
+        <div class="plan-price">Half<span> year</span></div>
+        <div class="plan-sub">Better rate per month than 3-month</div>
+        <ul class="plan-feats">
+          <li>Everything in 3-month</li>
+          <li>1 free trainer consult</li>
+          <li>Progress check-in</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Enquire</a>
+      </div>
+      <div class="plan-card best">
+        <span class="best-badge">MOST POPULAR</span>
+        <h4>Annual</h4>
+        <div class="plan-price">12<span> months</span></div>
+        <div class="plan-sub">Lowest effective monthly rate</div>
+        <ul class="plan-feats">
+          <li>Everything in 6-month</li>
+          <li>Priority evening slot</li>
+          <li>Quarterly progress review</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Enquire</a>
+      </div>
+      <div class="plan-card">
+        <h4>Lifetime</h4>
+        <div class="plan-price">One-time<span> buy-in</span></div>
+        <div class="plan-sub">Pay once, train for life</div>
+        <ul class="plan-feats">
+          <li>Everything in Annual</li>
+          <li>No renewal, ever</li>
+          <li>Locked-in floor access</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost">Enquire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:36px;">
+      <p class="sec-kicker">FROM THE FLOOR</p>
+      <h2>What members say</h2>
+    </div>
+    <div class="test-wrap">
+      <div class="test-track" id="testTrack">
+        <div class="test-slide"><div class="test-card"><p>Trainers here are genuinely helpful and cooperative — the equipment feels modern, not worn out.</p><div class="who">IRON member</div></div></div>
+        <div class="test-slide"><div class="test-card"><p>Good equipment, great people, and a trainer who actually corrects your form.</p><div class="who">IGRIS member</div></div></div>
+        <div class="test-slide"><div class="test-card"><p>The ambiance keeps me coming back — it doesn't feel like a chore to show up.</p><div class="who">IRON member</div></div></div>
+      </div>
+      <div class="test-nav" id="testNav"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-kicker">GET IN TOUCH</p>
+      <h2>Visit or call</h2>
+      <p>Contact details for both floors will appear here.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h4>IRON</h4>
+        <div class="contact-line"><b>Address:</b> xxxxx xxxxx, xxxxx xxxxx</div>
+        <div class="contact-line"><b>Phone:</b> xxxxx xxxxx</div>
+        <div class="contact-line"><b>Rating:</b> 4.8★ from 192 reviews</div>
+      </div>
+      <div class="contact-card">
+        <h4>IGRIS</h4>
+        <div class="contact-line"><b>Address:</b> xxxxx xxxxx, xxxxx xxxxx</div>
+        <div class="contact-line"><b>Phone:</b> xxxxx xxxxx</div>
+        <div class="contact-line"><b>Rating:</b> 4.5★ from 34 reviews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand" style="display:flex;"><span class="dot"></span> LEVEL UP</div>
+    <p>IRON · IGRIS</p>
+  </div>
+</footer>
+
+
+<div class="modal" id="authModal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="modal-close" id="authClose" type="button" aria-label="Close">×</button>
+    <div class="auth-tabs">
+      <button class="auth-tab active" type="button" data-mode="login">Login</button>
+      <button class="auth-tab" type="button" data-mode="register">Sign up</button>
+    </div>
+    <h3 id="authTitle">Welcome back</h3>
+    <form id="authForm" novalidate>
+      <div class="field" id="nameField" hidden>
+        <label for="authName">Name</label>
+        <input type="text" id="authName" autocomplete="name" maxlength="60">
+      </div>
+      <div class="field">
+        <label for="authEmail">Email</label>
+        <input type="email" id="authEmail" autocomplete="email" maxlength="120">
+      </div>
+      <div class="field">
+        <label for="authPass">Password</label>
+        <input type="password" id="authPass" autocomplete="current-password" maxlength="100">
+      </div>
+      <div class="auth-error" id="authError" role="alert"></div>
+      <button class="btn btn-primary" id="authSubmit" type="submit" style="width:100%; justify-content:center;">Login</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
